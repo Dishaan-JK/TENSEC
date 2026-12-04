@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASKLYY | Plan Your Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <section class="brand-section">
+
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="30" height="30" viewBox="0 0 40 40">
+                        <rect x="7" y="5" width="26" height="30" rx="7"
+                            fill="none" stroke="white" stroke-width="2.5"/>
+                        <path d="M13 15 L16 18 L21 12 M13 25 L16 28 L21 22"
+                            stroke="white" stroke-width="2.5"
+                            fill="none" stroke-linecap="round"/>
+                        <path d="M24 16 H28 M24 26 H28"
+                            stroke="white" stroke-width="2"
+                            stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="logo-name">TASKLYY<span class="logo-dot">.</span></span>
+            </div>
+
+            <h1>
+                Make space<br>
+                for what <span>matters.</span>
+            </h1>
+
+            <p class="quote">
+                "A little progress each day adds up to big results."
+            </p>
+
+            <div class="quote-line"></div>
+
+        </section>
+
+        <section class="form-section">
+
+            <h2 id="authHeading">Welcome back.</h2>
+            <p id="authDescription">Sign in to pick up where you left off.</p>
+
+            <form id="authForm">
+
+                <label for="username">Username</label>
+                <input type="text" id="username"
+                    placeholder="Enter your username" autocomplete="username"
+                    minlength="4" maxlength="50" pattern="[A-Za-z0-9_.-]+" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                    placeholder="Enter your password" autocomplete="current-password"
+                    minlength="8" maxlength="128" required>
+
+                <button id="submitButton" type="submit">SIGN IN →</button>
+
+            </form>
+
+            <p id="errorMessage" role="alert" aria-live="polite"></p>
+            <p class="auth-switch">
+                <span id="switchPrompt">New to Taskly?</span>
+                <button id="modeSwitch" class="link-button" type="button">Create an account</button>
+            </p>
+
+        </section>
+
+    </div>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
